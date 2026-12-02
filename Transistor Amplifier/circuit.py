@@ -1,0 +1,17 @@
+import torch
+
+VDD = 5.0
+
+RD = 50.0
+RS = 20.0
+
+RG1 = 100.0
+RG2 = 200.0
+
+CIN = 1e-6
+
+VIN_AMPLITUDE = 0.01
+VIN_FREQUENCY = 100e3
+
+T_START = 0.0
+T_END = 100e-6
